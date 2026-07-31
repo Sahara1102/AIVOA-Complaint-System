@@ -30,7 +30,11 @@ const complaintSlice = createSlice({
       };
     },
 
-    clearComplaintData: () => initialState,
+    clearComplaintData: () => {
+      return {
+        ...initialState,
+      };
+    },
   },
 });
 
