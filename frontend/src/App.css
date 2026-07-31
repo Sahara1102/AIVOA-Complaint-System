@@ -1,0 +1,42 @@
+body {
+  background: #f4f6f9;
+}
+
+.MuiContainer-root {
+  width: 100%;
+  max-width: 100% !important;
+}
+
+.MuiPaper-root {
+  border-radius: 16px !important;
+}
+
+.MuiTextField-root {
+  margin-bottom: 6px;
+}
+
+.MuiButton-root {
+  text-transform: none !important;
+  border-radius: 8px !important;
+}
+
+.MuiLinearProgress-root {
+  border-radius: 10px;
+  height: 10px;
+}
+
+.MuiChip-root {
+  font-weight: 600;
+}
+
+.MuiTypography-h4 {
+  font-weight: 700 !important;
+}
+
+.MuiTypography-h5 {
+  font-weight: 600 !important;
+}
+
+.MuiPaper-root:hover {
+  transition: 0.2s ease-in-out;
+}
